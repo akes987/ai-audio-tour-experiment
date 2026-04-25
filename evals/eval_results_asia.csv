@@ -1,0 +1,11 @@
+run_id,test_id,agent_type,location,interests,duration_min,timestamp,latency_seconds,total_words,sections_generated,no_markdown_pass,no_links_pass
+tc1_multi,tc1,multi,"Tokyo, Japan",Architecture | Culture,5,2026-04-25T14:46:08.111152,40.47,592,Architecture | Culture,True,True
+tc1_single,tc1,single,"Tokyo, Japan",Architecture | Culture,5,2026-04-25T14:46:17.764648,9.65,595,Architecture | Culture,True,True
+tc2_multi,tc2,multi,"Bangkok, Thailand",History | Culinary,5,2026-04-25T14:46:56.257223,32.67,559,History | Culinary,True,True
+tc2_single,tc2,single,"Bangkok, Thailand",History | Culinary,5,2026-04-25T14:47:03.069156,6.81,421,History | Culinary,True,True
+tc3_multi,tc3,multi,"Mumbai, India",History | Culture,5,2026-04-25T14:47:47.881904,39.41,585,History | Culture,True,True
+tc3_single,tc3,single,"Mumbai, India",History | Culture,5,2026-04-25T14:47:54.453858,6.57,414,History | Culture,True,True
+tc4_multi,tc4,multi,"Seoul, South Korea",Architecture | Culinary,5,2026-04-25T14:48:32.997526,33.87,705,Architecture | Culinary,False,True
+tc4_single,tc4,single,"Seoul, South Korea",Architecture | Culinary,5,2026-04-25T14:48:41.226825,8.23,516,Architecture | Culinary,True,True
+tc5_multi,tc5,multi,"Hanoi, Vietnam",History | Culinary,5,2026-04-25T14:49:17.083235,30.42,565,History | Culinary,False,True
+tc5_single,tc5,single,"Hanoi, Vietnam",History | Culinary,5,2026-04-25T14:49:23.575573,6.49,388,History | Culinary,True,True

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environments
+.env
+.venv
+venv/
+env/
+
+# Audio output
+*.mp3
+*.wav
+
+# macOS
+.DS_Store
+
+# Eval output
+evals/eval_results.json
+
+# VS Code
+.vscode/

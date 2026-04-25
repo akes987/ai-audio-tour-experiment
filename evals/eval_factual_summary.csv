@@ -1,0 +1,11 @@
+run_id,agent_type,location,total_claims,supported,refuted,unverifiable,accuracy_rate,avg_confidence
+tc1_multi,multi,"Tokyo, Japan",8,8,0,0,1.0,0.9
+tc1_single,single,"Tokyo, Japan",8,8,0,0,1.0,0.91
+tc2_multi,multi,"Bangkok, Thailand",8,7,0,1,0.88,0.83
+tc2_single,single,"Bangkok, Thailand",8,8,0,0,1.0,0.9
+tc3_multi,multi,"Mumbai, India",5,5,0,0,1.0,0.9
+tc3_single,single,"Mumbai, India",4,4,0,0,1.0,0.9
+tc4_multi,multi,"Seoul, South Korea",5,5,0,0,1.0,0.9
+tc4_single,single,"Seoul, South Korea",8,7,1,0,0.88,0.9
+tc5_multi,multi,"Hanoi, Vietnam",1,0,0,0,0.0,0.7
+tc5_single,single,"Hanoi, Vietnam",7,7,0,0,1.0,0.9

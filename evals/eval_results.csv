@@ -1,0 +1,5 @@
+run_id,test_id,agent_type,location,interests,duration_min,timestamp,latency_seconds,total_words,sections_generated,no_markdown_pass,no_links_pass
+tc1_multi,tc1,multi,"Mexico City, Mexico",History | Culinary,10,2026-04-25T00:44:52.445219,37.73,744,History | Culinary,True,True
+tc1_single,tc1,single,"Mexico City, Mexico",History | Culinary,10,2026-04-25T00:45:04.632693,12.18,400,History | Culinary,True,True
+tc2_multi,tc2,multi,"Toronto, Ontario, Canada",Architecture | Culture,10,2026-04-25T00:45:59.933215,48.78,1052,Architecture | Culture,True,True
+tc2_single,tc2,single,"Toronto, Ontario, Canada",Architecture | Culture,10,2026-04-25T00:46:08.146247,8.21,500,Architecture | Culture,True,True
